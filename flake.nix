@@ -13,7 +13,7 @@
       type = "github";
       owner = "degoog-org";
       repo = "degoog";
-      ref = "1.2.0";
+      ref = "1.3.0";
       flake = false;
     };
   };
